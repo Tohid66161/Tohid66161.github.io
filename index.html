@@ -245,7 +245,7 @@
     <div class="pub-item">
       <div class="pub-video">
                 <video width="640" height="200" controls>
-      <source src="Media1.mp4" type="video/mp4">
+      <source src="Localization_Adversary.mp4" type="video/mp4">
       </video>
       </div>
 
@@ -365,7 +365,7 @@
        <div class="pub-item">
       <div class="pub-video">
                 <video width="640" height="200" controls>
-      <source src="Media5.mp4" type="video/mp4">
+      <source src="CKF.mp4" type="video/mp4">
       </video>
       </div>
 
@@ -379,7 +379,7 @@
           <strong>Tohid Kargar Tasooji*</strong>, Ramviyas Parasuraman
         </p>
         <p class="pub-details">
-          <em> Submitted to the 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2026)</em>.
+          <em> Submitted to the 2027 IEEE International Conference on Robotics and Automation (ICRA 2027) </em>.
         </p>
        <p class="pub-links">
            [<a href="https://github.com/kargarta/Distributed-Event-Based-CKF-for-Multi-Robot-Localization-in-Sparse-and-Adversarial-Environments" target="_blank">Code</a> ]
@@ -420,7 +420,7 @@ networks with dynamic maneuvers.        </p>
     <div class="pub-item">
       <div class="pub-video">
                 <video width="640" height="200" controls>
-      <source src="Media6.mp4" type="video/mp4">
+      <source src="CBF.mp4" type="video/mp4">
       </video>
       </div>
 
@@ -467,7 +467,7 @@ control while adapting to rapidly changing conditions.       </p>
  <div class="pub-item">
       <div class="pub-video">
                 <video width="640" height="200" controls>
-      <source src="Media7.mp4" type="video/mp4">
+      <source src="Target_Tracking.mp4" type="video/mp4">
       </video>
       </div>
 
@@ -521,7 +521,7 @@ system resilience against different adversary levels.      </p>
  <div class="pub-item">
       <div class="pub-video">
                 <video width="640" height="200" controls>
-      <source src="Media8.mp4" type="video/mp4">
+      <source src="NMPC.mp4" type="video/mp4">
       </video>
       </div>
 
@@ -536,7 +536,7 @@ Transportation with Multi-Quadrotors
           <strong>Tohid Kargar Tasooji*</strong>, Sakineh Khodadadi, Guangjun Liu
         </p>
         <p class="pub-details">
-          <em> Submitted to the 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2026)</em>.
+          <em> Submitted to the 2027 American Control Conference (ACC 2027)</em>.
         </p>
         <p class="pub-links">
           [ <a href="https://arxiv.org/abs/2504.03123" target="_blank">Paper</a>  ]
@@ -576,7 +576,7 @@ resource-constrained environments.      </p>
  <div class="pub-item">
       <div class="pub-video">
                 <video width="640" height="200" controls>
-      <source src="Media9.mp4" type="video/mp4">
+      <source src="RL_CBF.mp4" type="video/mp4">
       </video>
       </div>
 
@@ -591,7 +591,7 @@ Navigation in Uncertain Adversarial Environments
           <strong>Tohid Kargar Tasooji*</strong>, Ramviyas Parasuraman
         </p>
         <p class="pub-details">
-          <em> Submitted to the 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2026)</em>.
+          <em> Submitted to the 2027 IEEE International Conference on Robotics and Automation (ICRA 2027)</em>.
         </p>
         <p class="pub-links">
           [ 
@@ -632,7 +632,7 @@ multi-robot navigation in uncertain environments.      </p>
      <div class="pub-item">
       <div class="pub-video">
                 <video width="640" height="200" controls>
-      <source src="Media10.mp4" type="video/mp4">
+      <source src="Coordination_Uncertainity.mp4" type="video/mp4">
       </video>
 
       </div>
@@ -682,6 +682,87 @@ provide a practical means to incorporate uncertainty into
 consensus controllers, demonstrating effectiveness in multirobot
 coordination for time-critical applications such as search
 and rescue, exploration, and coordinated surveillance.      </p>
+      </div>
+    </div>
+
+
+      <div class="pub-item">
+      <div class="pub-video">
+                <video width="640" height="400" controls>
+      <source src="LLM.mp4" type="video/mp4">
+      </video>
+      </div>
+
+ <div class="pub-info">
+        <h3>
+          <a href="#" target="_blank">
+           Adaptive Formation Control for Multi-Robot Navigation in Degraded Corridor Environments
+          </a>
+        </h3>
+        <p class="pub-authors">
+          <strong>Tohid Kargar Tasooji*</strong>, Ramviyas Parasuraman
+        </p>
+        <p class="pub-details">
+          <em>  Submitted to the 2027 IEEE International Conference on Robotics and Automation (ICRA 2027) </em>.
+        </p>
+        
+        <p>
+        <div style="margin-top:8px; color:#333; font-size:0.72rem; line-height:1.45;">
+Multi-robot systems operating in cluttered, de-
+graded environments must simultaneously maintain formation,
+avoid obstacles, preserve connectivity, and progress toward
+mission objectives. These requirements are often conflicting,
+particularly in narrow passages where rigid formations and
+conservative safety constraints can induce deadlock. This pa-
+per presents a hierarchical LLM–MPC–CBF framework that
+enables a team of mobile robots to adapt their formation and
+task priorities online while ensuring safety in geometrically un-
+structured environments. At the low level, each robot executes
+a Model Predictive Control (MPC) scheme augmented with
+Control Barrier Function (CBF) constraints that enforce inter-
+robot collision avoidance and safety with respect to rectangular
+obstacles. The MPC cost encodes goal reaching, formation
+maintenance (square in open space, single-file in corridors), con-
+nectivity surrogates, and obstacle avoidance. At the high level,
+a Large Language Model (LLM) acts as a semantic supervisor:
+given a compact state summary, it produces task weights and
+safety parameters (e.g., minimum distances, obstacle margins,
+formation mode). Importantly, LLM queries are event-triggered
+rather than continuous: when the team experiences an area
+transition (such as entering or exiting a narrow corridor, or
+a significant change in congestion or connectivity), the LLM
+is invoked to update these parameters and thus reconfigure
+the MPC problem. Between events, the low-level MPC–CBF
+controllers run at a fixed rate using the last LLM update.
+Experimental results in a Robotarium-compatible environment
+demonstrate safe, deadlock-free navigation under intermittent
+connectivity, outperforming current baselines.      </div>
+    </div>
+
+          <div class="pub-item">
+      <div class="pub-video">
+                <video width="640" height="400" controls>
+      <source src="Diffusion.mp4" type="video/mp4">
+      </video>
+      </div>
+
+ <div class="pub-info">
+        <h3>
+          <a href="#" target="_blank">
+           Diffusion-Learned Uncertainty in Surrounding-Vehicle
+Predictions for Tube MPC in Autonomous Driving
+          </a>
+        </h3>
+        <p class="pub-authors">
+          Sakineh Khodadadi, <strong>Tohid Kargar Tasooji*</strong>, Sakineh Khodadadi,  I. Kovalenko,  S. Brennan
+        </p>
+        <p class="pub-details">
+          <em>  Submitted to IEEE Transportation Electrification Conference (ITEC 2027)</em>.
+        </p>
+        
+        <p>
+        <div style="margin-top:8px; color:#333; font-size:0.72rem; line-height:1.45;">
+Planning in interactive traffic requires the ego vehicle to account for uncertainty in surrounding vehicles’ future motions. A single nominal forecast does not represent the range of possible trajectories that may affect collision avoidance. We present a prediction-and-control framework that combines a lane-aware GRU, conditional residual diffusion, and Tube Model Predictive Control (Tube MPC). The GRU predicts a nominal trajectory for each surrounding vehicle from its observed motion history and lane context. A conditional diffusion model learns the distribution of residual trajectories—the differences between recorded futures and nominal forecasts—and generates temporally structured residual samples conditioned on the observed scene and nominal prediction. Adding each sample to its nominal forecast produces candidate future trajectories, which are converted into time-varying occupancy regions that serve as obstacle constraints. Tube MPC plans the ego vehicle’s nominal motion around these regions while accounting for ego tracking error through a propagated error tube. We evaluate prediction performance on Argoverse 2 and closed-loop planning performance in CARLA. Comparisons with nominal-forecast Tube MPC and probabilistic-prediction baselines assess trajectory error, collision rate, route progress, ride comfort, and computation time.     </p>
       </div>
     </div>
 
